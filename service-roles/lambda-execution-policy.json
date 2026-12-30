@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowLambdaLogStreamCreation",
+      "Effect": "Allow",
+      "Action": "logs:CreateLogStream",
+      "Resource": "arn:aws:logs:us-east-1:123456789012:log-group:/aws/lambda/example-application:log-stream:*"
+    },
+    {
+      "Sid": "AllowLambdaLogPublishing",
+      "Effect": "Allow",
+      "Action": "logs:PutLogEvents",
+      "Resource": "arn:aws:logs:us-east-1:123456789012:log-group:/aws/lambda/example-application:log-stream:*"
+    }
+  ]
+}
